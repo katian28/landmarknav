@@ -1,0 +1,21 @@
+name,category,lat,lon,physical_size_m2,visual_score_raw,cultural_ind,functional_ut_raw,google_review_count,node_id,verified
+Union Square Park,park,40.7359,-73.9906,26000,0.85,1,0.2,18400,N01,VERIFY
+Whole Foods Union Square,supermarket,40.7353,-73.9910,4200,0.68,0,0.9,4200,N01,VERIFY
+Barnes & Noble Union Square,retail,40.7356,-73.9913,3800,0.72,1,0.7,3100,N01,estimated
+Chase Bank Union Square,bank,40.7361,-73.9901,650,0.52,0,0.9,320,N01,estimated
+Trader Joe's Union Square,supermarket,40.7348,-73.9918,2200,0.65,0,0.9,5800,N01,VERIFY
+Flatiron Building,landmark,40.7411,-73.9897,5500,0.98,1,0.1,14082,N02,confirmed
+Madison Square Park,park,40.7421,-73.9877,26000,0.88,1,0.2,12600,N02,VERIFY
+Shake Shack Madison Square Park,restaurant,40.7419,-73.9882,180,0.75,1,0.9,8900,N02,VERIFY
+Eataly NYC Flatiron,market,40.7417,-73.9894,6500,0.82,1,0.85,14500,N02,VERIFY
+HSBC Bank 23rd St,bank,40.7409,-73.9903,720,0.54,0,0.9,280,N02,estimated
+Appellate Division Courthouse,government,40.7435,-73.9882,8500,0.90,1,0.1,1200,N03,VERIFY
+New York Life Building,landmark,40.7448,-73.9871,42000,0.95,1,0.1,3800,N03,VERIFY
+Metropolitan Life Tower,landmark,40.7443,-73.9876,28000,0.94,1,0.1,4100,N03,VERIFY
+CVS 27th & Park,pharmacy,40.7438,-73.9869,800,0.48,0,0.85,340,N03,estimated
+TD Bank Madison Ave,bank,40.7441,-73.9873,680,0.51,0,0.9,290,N03,estimated
+Macy's Herald Square,retail,40.7508,-73.9887,210000,0.92,1,0.95,32000,N04,VERIFY
+Empire State Building,landmark,40.7484,-73.9967,257000,0.99,1,0.2,105000,N04,confirmed
+Penn Station,transport,40.7505,-73.9934,170000,0.88,1,0.95,28000,N04,VERIFY
+Bank of America 34th St,bank,40.7511,-73.9882,900,0.55,0,0.9,410,N04,estimated
+Duane Reade Herald Square,pharmacy,40.7506,-73.9891,650,0.50,0,0.85,520,N04,estimated

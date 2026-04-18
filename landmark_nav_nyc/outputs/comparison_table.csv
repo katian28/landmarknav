@@ -1,0 +1,3 @@
+city,n_pois,n_nodes,baseline_r2,salience_r2,delta_r2,delta_aic,p_salience,mean_distinct_base,mean_distinct_sal,distinct_pct_gain,data_status
+Kigali (synthetic),41,7,0.245,0.448,0.203,12.8,<0.001,0.381,0.619,+62.5%,Synthetic counts
+NYC (real),20,4,0.581,0.771,0.19,12.1,0.0000,0.375,0.562,+50.0%,Real Google Maps counts

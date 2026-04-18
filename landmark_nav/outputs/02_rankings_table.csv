@@ -1,0 +1,8 @@
+node_id,baseline_top,baseline_category,baseline_score,salience_top,salience_category,salience_score,same_landmark
+N01,Ministry of Finance Building,government,0.9443153893305931,Kigali City Tower,commercial,0.6376434636773681,False
+N02,Nakumatt / Shoprite Remera,supermarket,0.7409276328131027,MTN Center Kigali,telecom,1.5682797441429266,False
+N03,Rubangura House,commercial,0.5563081565869815,Remera Roundabout Sculpture,landmark,0.7025818310864588,False
+N04,RSSB Tower,government,1.1460183214785764,RSSB Tower,government,1.2739579812346122,True
+N05,EAX Rwanda (Commodity Exchange),commercial,0.6410613766897489,EAX Rwanda (Commodity Exchange),commercial,0.5367538235851779,True
+N06,BK Arena (Amahoro Stadium),stadium,2.183053052617934,Kimironko Market,market,2.4056652812114785,False
+N07,Nyarutarama Rugby Stadium,stadium,1.8965386241362128,Radisson Blu Kigali,hotel,1.7043956252776469,False

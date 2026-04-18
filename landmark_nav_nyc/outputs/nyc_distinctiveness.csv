@@ -1,0 +1,5 @@
+node_id,baseline_top,baseline_cat,baseline_d,salience_top,salience_cat,salience_d,salience_wins
+N01,Union Square Park,park,0.5,Barnes & Noble Union Square,retail,0.5,False
+N02,Madison Square Park,park,0.5,Eataly NYC Flatiron,market,1.0,True
+N03,New York Life Building,landmark,0.25,New York Life Building,landmark,0.25,False
+N04,Empire State Building,landmark,0.25,Macy's Herald Square,retail,0.5,True

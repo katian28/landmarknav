@@ -1,0 +1,8 @@
+node_id,node_name,n_pois_at_node,baseline_top,baseline_category,baseline_score,baseline_distinct,salience_top,salience_category,salience_score,salience_distinct,same_landmark,salience_wins
+N01,Kacyiru Junction,5,Ministry of Finance Building,government,0.9443,0.3333,Kigali City Tower,commercial,0.6376,0.25,False,False
+N02,UTC / Telecom Junction,5,Nakumatt / Shoprite Remera,supermarket,0.7409,0.5,MTN Center Kigali,telecom,1.5683,1.0,False,True
+N03,Remera Roundabout,7,Rubangura House,commercial,0.5563,0.25,Remera Roundabout Sculpture,landmark,0.7026,0.5,False,True
+N04,Gisimenti Junction,6,RSSB Tower,government,1.146,0.3333,RSSB Tower,government,1.274,0.3333,True,False
+N05,Sonatubes Junction,6,EAX Rwanda (Commodity Exchange),commercial,0.6411,0.25,EAX Rwanda (Commodity Exchange),commercial,0.5368,0.25,True,False
+N06,Kimironko Market Gate,6,BK Arena (Amahoro Stadium),stadium,2.1831,0.5,Kimironko Market,market,2.4057,1.0,False,True
+N07,Nyarutarama T-Junction,6,Nyarutarama Rugby Stadium,stadium,1.8965,0.5,Radisson Blu Kigali,hotel,1.7044,1.0,False,True

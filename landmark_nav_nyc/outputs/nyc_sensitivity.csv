@@ -1,0 +1,7 @@
+perturbation,rho,stable
+w1 +10%,0.9895,True
+w1 -10%,0.9895,True
+w2 +10%,1.0,True
+w2 -10%,1.0,True
+w3 +10%,0.9835,True
+w3 -10%,0.9684,True

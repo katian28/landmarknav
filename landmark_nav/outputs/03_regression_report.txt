@@ -1,0 +1,33 @@
+REGRESSION ANALYSIS REPORT
+Landmark Nav Mini Capstone · Katia Gwaneza Nkurunziza · Minerva 2026
+Generated from: data/kigali_scored.csv  (n=41)
+
+RQ1: Does a multi-factor salience model better predict collective attention
+     (Google review count) than a size-only baseline?
+
+DV: log(google_review_count + 1) — log-transformed to address heavy tail
+
+MODEL A — BASELINE (size-only)
+  Predictor:   baseline_score_z = standardised log(physical_size_m2)
+  Intercept:   6.1095 (SE=0.1699, t=35.962, p=0.0000)
+  β_baseline:  0.6124 (SE=0.1720, t=3.561, p=0.0010)
+  R²:          0.2453
+  AIC:         125.21
+  5-fold RMSE: 1.0929 ± 0.3003
+
+MODEL B — SALIENCE (multi-factor)
+  Predictor:   salience_score_z = 0.40·visual + 0.35·cultural + 0.25·functional
+  Intercept:   6.1095 (SE=0.1453, t=42.043, p=0.0000)
+  β_salience:  0.8274 (SE=0.1471, t=5.624, p=0.0000)
+  R²:          0.4478
+  AIC:         112.39
+  5-fold RMSE: 0.9469 ± 0.2216
+
+COMPARISON
+  ΔR²   = +0.2025  (B − A)    criterion ≥ +0.10 → MET
+  ΔAIC  = +12.81  (A − B)    criterion > +2.0  → MET
+  p(β)  = 0.0000             criterion < 0.05  → MET
+  ΔRMSE = +0.1460  (positive = B is better)
+
+CONCLUSION: SUCCESS
+The salience model meets at least one pre-registered success criterion.

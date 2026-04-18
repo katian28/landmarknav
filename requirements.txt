@@ -1,0 +1,13 @@
+# Landmark Nav — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core pipeline (always required)
+pandas>=1.5.0
+numpy>=1.23.0
+scipy>=1.9.0
+matplotlib>=3.6.0
+
+# Optional: live OSM extraction (requires internet)
+# Uncomment and install when running 01_extract_osm.py --real
+# osmnx>=1.3.0
+# geopandas>=0.12.0

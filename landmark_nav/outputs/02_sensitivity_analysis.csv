@@ -1,0 +1,7 @@
+perturbation,w1_visual,w2_cultural,w3_functional,spearman_rho,p_value,stable
+w1_visual +10%,0.455,0.318,0.227,0.9909,0.0,True
+w1_visual -10%,0.333,0.389,0.278,0.9691,0.0,True
+w2_cultural +10%,0.364,0.409,0.227,0.9857,0.0,True
+w2_cultural -10%,0.444,0.278,0.278,0.9761,0.0,True
+w3_functional +10%,0.364,0.318,0.318,0.9346,0.0,True
+w3_functional -10%,0.444,0.389,0.167,0.9705,0.0,True
